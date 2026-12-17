@@ -1,0 +1,37 @@
+{
+  "name": "Sage",
+  "description": "Mauve taupe and pale sage: quiet, almost colourless, earthy.",
+  "source": "https://coolors.co/4e3d42-6d6466-9f9f92-c9d5b5-e3dbdb",
+  "scales": {
+    "mauve": {
+      "800": "#4e3d42",
+      "600": "#6d6466"
+    },
+    "sage": {
+      "400": "#9f9f92",
+      "200": "#c9d5b5"
+    },
+    "mist": {
+      "200": "#e3dbdb"
+    }
+  },
+  "roles": {
+    "brand": "mauve",
+    "accent": "sage",
+    "neutral": "mist",
+    "light": "sage",
+    "highlight": "mist"
+  },
+  "tokens": {
+    "brand.default": "mauve.800",
+    "brand.hover": "mauve.900",
+    "dark.default": "mauve.800",
+    "dark.hover": "mauve.900",
+    "dark.muted": "mauve.700",
+    "accent.default": "sage.600",
+    "accent.hover": "sage.700",
+    "accent.strong": "sage.800",
+    "accent.onLight": "sage.700",
+    "focus": "sage.600"
+  }
+}

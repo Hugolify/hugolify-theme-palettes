@@ -1,0 +1,45 @@
+{
+  "name": "Orchid",
+  "description": "Petrol blue and night indigo, violet accent, orchid pinks.",
+  "source": "https://coolors.co/012a36-29274c-7e52a0-d295bf-e6bccd",
+  "scales": {
+    "petrol": {
+      "900": "#012a36"
+    },
+    "indigo": {
+      "900": "#29274c"
+    },
+    "violet": {
+      "600": "#7e52a0"
+    },
+    "rose": {
+      "400": "#d295bf",
+      "300": "#e6bccd"
+    },
+    "slate": {
+      "hue": 222,
+      "chroma": 0.015
+    }
+  },
+  "roles": {
+    "brand": "petrol",
+    "accent": "violet",
+    "neutral": "slate",
+    "light": "rose",
+    "highlight": "violet"
+  },
+  "tokens": {
+    "brand.hover": "indigo.900",
+    "dark.muted": "indigo.900",
+    "accent.onDark": "rose.400",
+    "light.default": "rose.200",
+    "light.hover": "rose.300",
+    "light.muted": "rose.100",
+    "light.strong": "violet.700",
+    "highlight.default": "violet.100",
+    "highlight.hover": "violet.200",
+    "highlight.muted": "violet.50",
+    "onDarkSoft": "rose.100",
+    "onDarkMuted": "rose.300"
+  }
+}

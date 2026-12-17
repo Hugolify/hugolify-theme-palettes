@@ -1,0 +1,40 @@
+{
+  "name": "Midnight",
+  "description": "Warm near-black, slate and periwinkle blue.",
+  "source": "https://coolors.co/191308-322a26-454b66-677db7-9ca3db",
+  "scales": {
+    "ink": {
+      "950": "#191308",
+      "900": "#322a26"
+    },
+    "periwinkle": {
+      "700": "#454b66",
+      "500": "#677db7",
+      "400": "#9ca3db"
+    },
+    "ash": {
+      "hue": 70,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "ink",
+    "accent": "periwinkle",
+    "neutral": "ash",
+    "light": "periwinkle",
+    "highlight": "ink"
+  },
+  "tokens": {
+    "dark.default": "ink.950",
+    "dark.hover": "ink.900",
+    "dark.muted": "ink.900",
+    "brand.strong": "ink.950",
+    "accent.onDark": "periwinkle.400",
+    "light.default": "periwinkle.100",
+    "light.hover": "periwinkle.200",
+    "light.muted": "periwinkle.50",
+    "highlight.default": "ink.100",
+    "highlight.hover": "ink.200",
+    "highlight.muted": "ink.50"
+  }
+}

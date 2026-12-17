@@ -1,0 +1,41 @@
+{
+  "name": "Navy",
+  "description": "Navy and steel blue on a cream highlight.",
+  "source": "https://coolors.co/0d1321-1d2d44-3e5c76-748cab-f0ebd8",
+  "scales": {
+    "navy": {
+      "950": "#0d1321",
+      "900": "#1d2d44",
+      "700": "#3e5c76",
+      "500": "#748cab"
+    },
+    "cream": {
+      "100": "#f0ebd8"
+    },
+    "fog": {
+      "hue": 250,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "navy",
+    "accent": "navy",
+    "neutral": "fog",
+    "light": "navy",
+    "highlight": "cream"
+  },
+  "tokens": {
+    "accent.default": "navy.700",
+    "accent.hover": "navy.800",
+    "accent.strong": "navy.900",
+    "accent.onDark": "navy.300",
+    "accent.onLight": "navy.700",
+    "focus": "navy.700",
+    "light.default": "navy.100",
+    "light.hover": "navy.200",
+    "light.muted": "navy.50",
+    "highlight.default": "cream.100",
+    "highlight.hover": "cream.200",
+    "highlight.muted": "cream.50"
+  }
+}

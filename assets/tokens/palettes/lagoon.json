@@ -1,0 +1,39 @@
+{
+  "name": "Lagoon",
+  "description": "Deep teal and a bright blue accent, cyan and blush, on a warm taupe grey.",
+  "source": "https://coolors.co/ffeaee-7f675b-0075f2-00f2f2-096b72",
+  "scales": {
+    "teal": {
+      "600": "#096b72",
+      "200": "#00f2f2"
+    },
+    "blue": {
+      "500": "#0075f2"
+    },
+    "taupe": {
+      "500": "#7f675b"
+    },
+    "blush": {
+      "100": "#ffeaee"
+    }
+  },
+  "roles": {
+    "brand": "teal",
+    "accent": "blue",
+    "neutral": "taupe",
+    "light": "teal",
+    "highlight": "blush"
+  },
+  "tokens": {
+    "accent.onDark": "blue.200",
+    "light.default": "teal.100",
+    "light.hover": "teal.200",
+    "light.muted": "teal.50",
+    "light.strong": "teal.700",
+    "highlight.default": "blush.100",
+    "highlight.hover": "blush.200",
+    "highlight.muted": "blush.50",
+    "onDarkSoft": "taupe.100",
+    "onDarkMuted": "taupe.200"
+  }
+}

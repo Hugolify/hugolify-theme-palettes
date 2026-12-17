@@ -1,0 +1,32 @@
+{
+  "name": "Sand",
+  "description": "Clay, blush and linen: a pale, soft palette; the text and the dark surfaces are a deep clay brown built from it.",
+  "source": "https://coolors.co/d0b8ac-f3d8c7-efe5dc-fbfefb-ffffff",
+  "scales": {
+    "clay": {
+      "300": "#d0b8ac",
+      "200": "#f3d8c7"
+    },
+    "linen": {
+      "100": "#efe5dc",
+      "50": "#fbfefb"
+    }
+  },
+  "roles": {
+    "brand": "clay",
+    "accent": "clay",
+    "neutral": "linen",
+    "light": "clay",
+    "highlight": "linen"
+  },
+  "tokens": {
+    "accent.default": "clay.600",
+    "accent.hover": "clay.700",
+    "accent.strong": "clay.800",
+    "accent.onLight": "clay.700",
+    "focus": "clay.600",
+    "highlight.default": "linen.100",
+    "highlight.hover": "linen.200",
+    "highlight.muted": "linen.50"
+  }
+}

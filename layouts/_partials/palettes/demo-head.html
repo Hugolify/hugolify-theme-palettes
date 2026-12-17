@@ -1,0 +1,15 @@
+{{- /* Palette switcher, head part: every palette scoped under
+       :root[data-palette] and the script that applies the stored choice.
+       For theme demos only: call it from the demo site's
+       layouts/_partials/head/scripts.html, never from a module, so a client
+       site never loads it. */ -}}
+{{- with resources.Get "css/palettes-demo.css" }}
+  {{- $css := . }}
+  {{- if hugo.IsProduction }}{{ $css = . | minify | fingerprint }}{{ end }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}"{{ with $css.Data.Integrity }} integrity="{{ . }}"{{ end }}>
+{{- end }}
+{{- with resources.Get "js/palettes-demo.js" }}
+  {{- $js := . | js.Build }}
+  {{- if hugo.IsProduction }}{{ $js = $js | minify | fingerprint }}{{ end }}
+  <script src="{{ $js.RelPermalink }}"{{ with $js.Data.Integrity }} integrity="{{ . }}"{{ end }}></script>
+{{- end }}

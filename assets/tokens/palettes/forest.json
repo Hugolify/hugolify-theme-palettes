@@ -1,0 +1,51 @@
+{
+  "name": "Forest",
+  "description": "Dark forest green and brick red, greens for every neutral.",
+  "scales": {
+    "forest": {
+      "50": "oklch(97.6% 0.004 172)",
+      "100": "oklch(95.0% 0.006 172)",
+      "200": "oklch(90.5% 0.008 172)",
+      "300": "oklch(82.0% 0.016 172)",
+      "400": "oklch(70.0% 0.018 172)",
+      "500": "oklch(58.0% 0.018 172)",
+      "600": "oklch(47.5% 0.018 172)",
+      "700": "oklch(38.0% 0.018 172)",
+      "800": "oklch(31.0% 0.019 172)",
+      "900": "oklch(26.5% 0.019 172)",
+      "950": "oklch(21.5% 0.012 172)"
+    },
+    "brick": {
+      "50": "oklch(97.6% 0.012 26)",
+      "100": "oklch(95.0% 0.028 26)",
+      "200": "oklch(90.5% 0.055 26)",
+      "300": "oklch(82.0% 0.095 26)",
+      "400": "oklch(70.0% 0.13 26)",
+      "500": "oklch(58.0% 0.15 26)",
+      "600": "oklch(47.5% 0.15 26)",
+      "700": "oklch(38.0% 0.13 26)",
+      "800": "oklch(31.0% 0.105 26)",
+      "900": "oklch(26.5% 0.08 26)",
+      "950": "oklch(21.5% 0.06 26)"
+    }
+  },
+  "roles": {
+    "brand": "forest",
+    "accent": "brick",
+    "neutral": "forest",
+    "light": "forest",
+    "highlight": "brick"
+  },
+  "tokens": {
+    "accent.onDark": "brick.300",
+    "accent.onLight": "brick.600",
+    "light.default": "forest.100",
+    "light.hover": "forest.200",
+    "light.muted": "forest.50",
+    "highlight.default": "brick.100",
+    "highlight.hover": "brick.200",
+    "highlight.muted": "brick.50",
+    "onDarkSoft": "forest.200",
+    "onDarkMuted": "forest.300"
+  }
+}

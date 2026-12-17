@@ -1,0 +1,50 @@
+{
+  "name": "Meadow",
+  "description": "Forest and meadow greens, mint and a pale sky blue.",
+  "source": "https://coolors.co/2f4b26-3e885b-85bda6-bedcfe-c0d7bb",
+  "scales": {
+    "green": {
+      "700": "#2f4b26",
+      "500": "#3e885b",
+      "300": "#c0d7bb"
+    },
+    "mint": {
+      "400": "#85bda6"
+    },
+    "sky": {
+      "200": "#bedcfe"
+    },
+    "moss": {
+      "hue": 150,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "green",
+    "accent": "green",
+    "neutral": "moss",
+    "light": "sky",
+    "highlight": "green"
+  },
+  "tokens": {
+    "brand.default": "green.700",
+    "brand.hover": "green.800",
+    "brand.strong": "green.900",
+    "dark.default": "green.700",
+    "dark.hover": "green.800",
+    "dark.muted": "green.600",
+    "dark.strong": "green.900",
+    "accent.default": "green.600",
+    "accent.hover": "green.700",
+    "accent.strong": "green.800",
+    "accent.onDark": "green.300",
+    "accent.onLight": "green.700",
+    "focus": "green.600",
+    "highlight.default": "green.300",
+    "highlight.hover": "green.400",
+    "highlight.muted": "green.100",
+    "highlight.strong": "green.800",
+    "onDarkSoft": "green.100",
+    "onDarkMuted": "mint.300"
+  }
+}

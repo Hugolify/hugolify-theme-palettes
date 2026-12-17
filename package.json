@@ -1,0 +1,31 @@
+{
+  "name": "hugolify-theme-palettes",
+  "version": "1.0.0",
+  "homepage": "https://www.hugolify.io",
+  "repository": "https://github.com/hugolify/hugolify-theme-palettes",
+  "bugs": {
+    "url": "https://github.com/hugolify/hugolify-theme-palettes/issues"
+  },
+  "author": {
+    "email": "sebousan@gmail.com",
+    "name": "Sébastien Moulène",
+    "url": "https://www.sebastienmoulene.com/"
+  },
+  "keywords": [
+    "hugolify",
+    "hugo",
+    "hugo-theme",
+    "design-system",
+    "design-tokens",
+    "palettes"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@hugolify/prettier-config": "^0.3.1",
+    "@uncinq/design-tokens": "^1.11.0"
+  }
+}

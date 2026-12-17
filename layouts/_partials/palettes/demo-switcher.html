@@ -1,0 +1,23 @@
+{{- /* Palette switcher, the control: a <select> of every palette of the
+       module, the site's own palette (params.palette) as the default. For
+       theme demos only: call it from the demo site's
+       layouts/_partials/footer/scripts.html, with palettes/demo-head.html in
+       the head. */ -}}
+{{- $palettes := slice -}}
+{{- range resources.Match "tokens/palettes/*.json" -}}
+  {{- $data := . | transform.Unmarshal -}}
+  {{- $palettes = $palettes | append (dict "slug" (path.BaseName .Name) "name" ($data.name | default (path.BaseName .Name))) -}}
+{{- end -}}
+{{- with $palettes }}
+<div class="palette-switcher">
+  <label for="palette-switcher">Palette</label>
+  <select id="palette-switcher" data-default="{{ site.Params.palette }}">
+    {{- if not site.Params.palette }}
+    <option value="">Design system</option>
+    {{- end }}
+    {{- range sort . "name" }}
+    <option value="{{ .slug }}"{{ if eq .slug site.Params.palette }} selected{{ end }}>{{ .name }}</option>
+    {{- end }}
+  </select>
+</div>
+{{- end }}
