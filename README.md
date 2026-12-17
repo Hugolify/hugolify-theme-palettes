@@ -1,4 +1,6 @@
-# hugolify-theme-palettes
+# Hugolify theme palettes
+
+<img width="1280" height="640" alt="share-hugolify-theme-palettes" src="https://github.com/user-attachments/assets/0e406f02-d2eb-4428-a87c-35fec7856e78" />
 
 Colour palettes for Hugolify sites styled by **hugolify-theme-design-system**: one parameter recolours the site, with or without a theme on top (hugolify-theme-5, hugolify-theme-6 and hugolify-theme-7 take their colours from it).
 
@@ -123,4 +125,4 @@ A new palette is a minor release, a change to an existing one a patch: it recolo
 
 ## Licensing
 
-MIT, see [LICENSE](LICENSE).
+Hugolify is free for personal or commercial projects (MIT license)
