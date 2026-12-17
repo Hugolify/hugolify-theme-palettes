@@ -1,0 +1,33 @@
+{
+  "name": "Dusk",
+  "description": "Muted lavender, heather greys and warm taupes.",
+  "source": "https://coolors.co/6c698d-d4d2d5-bfafa6-aa968a-6e6a6f",
+  "scales": {
+    "lavender": {
+      "500": "#6c698d"
+    },
+    "heather": {
+      "200": "#d4d2d5",
+      "500": "#6e6a6f"
+    },
+    "taupe": {
+      "300": "#bfafa6",
+      "400": "#aa968a"
+    }
+  },
+  "roles": {
+    "brand": "lavender",
+    "accent": "lavender",
+    "neutral": "heather",
+    "light": "lavender",
+    "highlight": "taupe"
+  },
+  "tokens": {
+    "light.default": "lavender.100",
+    "light.hover": "lavender.200",
+    "light.muted": "lavender.50",
+    "highlight.default": "taupe.200",
+    "highlight.hover": "taupe.300",
+    "highlight.muted": "taupe.100"
+  }
+}

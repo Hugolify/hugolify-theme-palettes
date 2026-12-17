@@ -6,16 +6,96 @@ Every palette passes the contrast checks of `scripts/build.js` (WCAG AA). Key ra
 
 | Palette | Brand | Accent | Light | Highlight | Text | Accent | On accent | On brand | Accent on dark | Accent on highlight |
 |---|---|---|---|---|---|---|---|---|---|---|
+| [Candy](#candy) | `#31173e` | `#9c3162` | `#bde0fe` | `#ffc8dd` | 16.4 | 6.5 | 6.9 | 15.9 | 11.0 | 7.2 |
+| [Cobalt](#cobalt) | `#03284f` | `#0353a4` | `#b9d6f2` | `#d8eaf9` | 16.3 | 7.1 | 7.6 | 14.8 | 9.9 | 8.4 |
+| [Coral](#coral) | `#331832` | `#a90042` | `#c6d8d3` | `#fdf0d5` | 16.4 | 7.1 | 7.6 | 15.9 | 7.7 | 9.8 |
+| [Dusk](#dusk) | `#211f34` | `#514e6f` | `#e9e9f1` | `#dad0ca` | 16.1 | 7.1 | 7.9 | 16.1 | 11.3 | 7.5 |
+| [Electric](#electric) | `#210068` | `#95004c` | `#cceffc` | `#ffc1d2` | 16.4 | 8.2 | 8.8 | 16.6 | 10.9 | 8.0 |
+| [Ember](#ember) | `#042a2b` | `#ae2600` | `#cdedf6` | `#ffeae2` | 16.3 | 6.4 | 6.8 | 15.3 | 5.5 | 8.8 |
+| [Espresso](#espresso) | `#322214` | `#5b686b` | `#edf0f3` | `#f1efee` | 16.3 | 5.4 | 5.7 | 15.3 | 11.7 | 7.7 |
 | [Forest](#forest) | `#1c2824` | `#9f2e2b` | `#ebf0ee` | `#ffe8e5` | 16.3 | 6.7 | 7.2 | 15.2 | 8.4 | 6.2 |
+| [Khaki](#khaki) | `#28270a` | `#7b4448` | `#d6ce93` | `#ebc9bc` | 16.0 | 7.0 | 7.6 | 15.1 | 9.8 | 7.2 |
 | [Lagoon](#lagoon) | `#002c30` | `#0058ba` | `#a0f9f8` | `#ffeaee` | 16.3 | 6.2 | 6.8 | 14.9 | 11.3 | 8.8 |
 | [Meadow](#meadow) | `#2f4b26` | `#36683b` | `#bedcfe` | `#c0d7bb` | 16.3 | 6.2 | 6.6 | 9.7 | 6.3 | 6.3 |
 | [Midnight](#midnight) | `#322a26` | `#55628e` | `#f0f2fb` | `#f1f0ee` | 16.4 | 5.6 | 6.0 | 14.0 | 7.6 | 7.5 |
 | [Mono](#mono) | `#000000` | `#000000` | `#f3f4f6` | `#fef9c2` | 17.8 | 21.0 | 21.0 | 21.0 | 17.8 | 19.6 |
 | [Navy](#navy) | `#1d2d44` | `#3e5c76` | `#f2f5f8` | `#f0ebd8` | 16.3 | 6.5 | 7.0 | 13.9 | 9.0 | 5.9 |
 | [Orchid](#orchid) | `#012a36` | `#7e52a0` | `#f3dde6` | `#f6f0fb` | 16.3 | 5.4 | 5.8 | 15.2 | 6.3 | 8.2 |
+| [Pastel](#pastel) | `#1d2227` | `#00684e` | `#fac9b8` | `#c5decd` | 16.2 | 6.2 | 6.8 | 16.1 | 11.5 | 7.1 |
+| [Saffron](#saffron) | `#264653` | `#00796d` | `#d7eee9` | `#f5e1b5` | 16.3 | 5.0 | 5.3 | 10.1 | 6.0 | 6.5 |
 | [Sage](#sage) | `#4e3d42` | `#5d5d4e` | `#c9d5b5` | `#e3dbdb` | 16.3 | 6.2 | 6.7 | 10.1 | 6.6 | 7.3 |
 | [Sand](#sand) | `#341e12` | `#6f5141` | `#f3d8c7` | `#efe5dc` | 17.4 | 7.1 | 7.2 | 15.7 | 11.6 | 8.5 |
 | [Wine](#wine) | `#461220` | `#b23a48` | `#fcb9b2` | `#fed0bb` | 16.4 | 5.5 | 5.9 | 15.4 | 9.3 | 5.8 |
+
+## Candy
+
+`params.palette: candy`
+
+Thistle, cotton-candy pinks and baby blues; deep purple text and dark surfaces built from the thistle.
+
+From https://coolors.co/cdb4db-ffc8dd-ffafcc-bde0fe-a2d2ff
+
+Roles: brand `thistle`, accent `pink`, neutral `lilac`, light `sky`, highlight `pink`.
+
+## Cobalt
+
+`params.palette: cobalt`
+
+Deep navy and saturated cobalt blues, a pale sky light.
+
+From https://coolors.co/b9d6f2-061a40-0353a4-006daa-003559
+
+Roles: brand `cobalt`, accent `cobalt`, neutral `fog`, light `cobalt`, highlight `cerulean`.
+
+## Coral
+
+`params.palette: coral`
+
+Dark plum, vivid raspberry and coral, with mint grey and cream.
+
+From https://coolors.co/331832-d81e5b-f0544f-c6d8d3-fdf0d5
+
+Roles: brand `plum`, accent `raspberry`, neutral `dove`, light `mint`, highlight `cream`.
+
+## Dusk
+
+`params.palette: dusk`
+
+Muted lavender, heather greys and warm taupes.
+
+From https://coolors.co/6c698d-d4d2d5-bfafa6-aa968a-6e6a6f
+
+Roles: brand `lavender`, accent `lavender`, neutral `heather`, light `lavender`, highlight `taupe`.
+
+## Electric
+
+`params.palette: electric`
+
+Deep indigo and violet, electric magenta, bright blue and ice.
+
+From https://coolors.co/f72585-7209b7-3a0ca3-4361ee-4cc9f0
+
+Roles: brand `violet`, accent `magenta`, neutral `haze`, light `blue`, highlight `magenta`.
+
+## Ember
+
+`params.palette: ember`
+
+Deep teal, sea blue and ice, with orange and burnt red.
+
+From https://coolors.co/042a2b-5eb1bf-cdedf6-ef7b45-d84727
+
+Roles: brand `teal`, accent `ember`, neutral `mist`, light `teal`, highlight `ember`.
+
+## Espresso
+
+`params.palette: espresso`
+
+Espresso brown and dark taupe with slate blue and greys.
+
+From https://coolors.co/93a3b1-7c898b-636564-4c443c-322214
+
+Roles: brand `espresso`, accent `slate`, neutral `ash`, light `slate`, highlight `espresso`.
 
 ## Forest
 
@@ -24,6 +104,16 @@ Every palette passes the contrast checks of `scripts/build.js` (WCAG AA). Key ra
 Dark forest green and brick red, greens for every neutral.
 
 Roles: brand `forest`, accent `brick`, neutral `forest`, light `forest`, highlight `brick`.
+
+## Khaki
+
+`params.palette: khaki`
+
+Khaki, straw and parchment with terracotta and dusty rose.
+
+From https://coolors.co/a3a380-d6ce93-efebce-d8a48f-bb8588
+
+Roles: brand `khaki`, accent `rose`, neutral `khaki`, light `khaki`, highlight `rose`.
 
 ## Lagoon
 
@@ -82,6 +172,26 @@ Petrol blue and night indigo, violet accent, orchid pinks.
 From https://coolors.co/012a36-29274c-7e52a0-d295bf-e6bccd
 
 Roles: brand `petrol`, accent `violet`, neutral `slate`, light `rose`, highlight `violet`.
+
+## Pastel
+
+`params.palette: pastel`
+
+Peach, sand, mint and aqua pastels around a charcoal grey.
+
+From https://coolors.co/fac9b8-e5d4c0-c5decd-a1e8cc-495159
+
+Roles: brand `charcoal`, accent `aqua`, neutral `charcoal`, light `peach`, highlight `mint`.
+
+## Saffron
+
+`params.palette: saffron`
+
+Charcoal teal and persian green, saffron yellow, sandy orange and burnt sienna.
+
+From https://coolors.co/264653-2a9d8f-e9c46a-f4a261-e76f51
+
+Roles: brand `slate`, accent `persian`, neutral `stone`, light `persian`, highlight `saffron`.
 
 ## Sage
 

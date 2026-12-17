@@ -1,0 +1,29 @@
+{
+  "name": "Candy",
+  "description": "Thistle, cotton-candy pinks and baby blues; deep purple text and dark surfaces built from the thistle.",
+  "source": "https://coolors.co/cdb4db-ffc8dd-ffafcc-bde0fe-a2d2ff",
+  "scales": {
+    "thistle": {
+      "300": "#cdb4db"
+    },
+    "pink": {
+      "200": "#ffc8dd",
+      "300": "#ffafcc"
+    },
+    "sky": {
+      "200": "#bde0fe",
+      "300": "#a2d2ff"
+    },
+    "lilac": {
+      "hue": 313,
+      "chroma": 0.01
+    }
+  },
+  "roles": {
+    "brand": "thistle",
+    "accent": "pink",
+    "neutral": "lilac",
+    "light": "sky",
+    "highlight": "pink"
+  }
+}

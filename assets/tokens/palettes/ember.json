@@ -1,0 +1,33 @@
+{
+  "name": "Ember",
+  "description": "Deep teal, sea blue and ice, with orange and burnt red.",
+  "source": "https://coolors.co/042a2b-5eb1bf-cdedf6-ef7b45-d84727",
+  "scales": {
+    "teal": {
+      "900": "#042a2b",
+      "400": "#5eb1bf",
+      "200": "#cdedf6"
+    },
+    "ember": {
+      "400": "#ef7b45",
+      "500": "#d84727"
+    },
+    "mist": {
+      "hue": 210,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "teal",
+    "accent": "ember",
+    "neutral": "mist",
+    "light": "teal",
+    "highlight": "ember"
+  },
+  "tokens": {
+    "accent.onDark": "ember.400",
+    "highlight.default": "ember.100",
+    "highlight.hover": "ember.200",
+    "highlight.muted": "ember.50"
+  }
+}

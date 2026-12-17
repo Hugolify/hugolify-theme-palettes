@@ -1,0 +1,39 @@
+{
+  "name": "Coral",
+  "description": "Dark plum, vivid raspberry and coral, with mint grey and cream.",
+  "source": "https://coolors.co/331832-d81e5b-f0544f-c6d8d3-fdf0d5",
+  "scales": {
+    "plum": {
+      "900": "#331832"
+    },
+    "raspberry": {
+      "500": "#d81e5b"
+    },
+    "coral": {
+      "400": "#f0544f"
+    },
+    "mint": {
+      "200": "#c6d8d3"
+    },
+    "cream": {
+      "100": "#fdf0d5"
+    },
+    "dove": {
+      "hue": 330,
+      "chroma": 0.01
+    }
+  },
+  "roles": {
+    "brand": "plum",
+    "accent": "raspberry",
+    "neutral": "dove",
+    "light": "mint",
+    "highlight": "cream"
+  },
+  "tokens": {
+    "accent.onDark": "coral.300",
+    "highlight.default": "cream.100",
+    "highlight.hover": "cream.200",
+    "highlight.muted": "cream.50"
+  }
+}

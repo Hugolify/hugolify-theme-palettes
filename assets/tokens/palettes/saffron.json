@@ -1,0 +1,43 @@
+{
+  "name": "Saffron",
+  "description": "Charcoal teal and persian green, saffron yellow, sandy orange and burnt sienna.",
+  "source": "https://coolors.co/264653-2a9d8f-e9c46a-f4a261-e76f51",
+  "scales": {
+    "slate": {
+      "700": "#264653"
+    },
+    "persian": {
+      "500": "#2a9d8f"
+    },
+    "saffron": {
+      "300": "#e9c46a"
+    },
+    "sienna": {
+      "400": "#e76f51",
+      "300": "#f4a261"
+    },
+    "stone": {
+      "hue": 220,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "slate",
+    "accent": "persian",
+    "neutral": "stone",
+    "light": "persian",
+    "highlight": "saffron"
+  },
+  "tokens": {
+    "brand.default": "slate.700",
+    "brand.hover": "slate.800",
+    "brand.strong": "slate.900",
+    "dark.default": "slate.700",
+    "dark.hover": "slate.800",
+    "dark.muted": "slate.600",
+    "dark.strong": "slate.900",
+    "accent.onDark": "saffron.300",
+    "onDarkSoft": "slate.100",
+    "onDarkMuted": "saffron.200"
+  }
+}

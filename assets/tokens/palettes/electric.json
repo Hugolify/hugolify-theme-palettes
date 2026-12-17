@@ -1,0 +1,34 @@
+{
+  "name": "Electric",
+  "description": "Deep indigo and violet, electric magenta, bright blue and ice.",
+  "source": "https://coolors.co/f72585-7209b7-3a0ca3-4361ee-4cc9f0",
+  "scales": {
+    "violet": {
+      "700": "#3a0ca3",
+      "600": "#7209b7"
+    },
+    "magenta": {
+      "400": "#f72585"
+    },
+    "blue": {
+      "500": "#4361ee",
+      "300": "#4cc9f0"
+    },
+    "haze": {
+      "hue": 280,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "violet",
+    "accent": "magenta",
+    "neutral": "haze",
+    "light": "blue",
+    "highlight": "magenta"
+  },
+  "tokens": {
+    "light.default": "blue.100",
+    "light.hover": "blue.200",
+    "light.muted": "blue.50"
+  }
+}

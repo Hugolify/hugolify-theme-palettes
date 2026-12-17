@@ -1,0 +1,28 @@
+{
+  "name": "Khaki",
+  "description": "Khaki, straw and parchment with terracotta and dusty rose.",
+  "source": "https://coolors.co/a3a380-d6ce93-efebce-d8a48f-bb8588",
+  "scales": {
+    "khaki": {
+      "400": "#a3a380",
+      "300": "#d6ce93",
+      "100": "#efebce"
+    },
+    "rose": {
+      "300": "#d8a48f",
+      "400": "#bb8588"
+    }
+  },
+  "roles": {
+    "brand": "khaki",
+    "accent": "rose",
+    "neutral": "khaki",
+    "light": "khaki",
+    "highlight": "rose"
+  },
+  "tokens": {
+    "light.default": "khaki.300",
+    "light.hover": "khaki.400",
+    "light.muted": "khaki.100"
+  }
+}

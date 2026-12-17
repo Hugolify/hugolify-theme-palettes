@@ -1,0 +1,35 @@
+{
+  "name": "Pastel",
+  "description": "Peach, sand, mint and aqua pastels around a charcoal grey.",
+  "source": "https://coolors.co/fac9b8-e5d4c0-c5decd-a1e8cc-495159",
+  "scales": {
+    "charcoal": {
+      "600": "#495159"
+    },
+    "aqua": {
+      "200": "#a1e8cc"
+    },
+    "peach": {
+      "200": "#fac9b8"
+    },
+    "mint": {
+      "200": "#c5decd"
+    },
+    "beige": {
+      "200": "#e5d4c0"
+    }
+  },
+  "roles": {
+    "brand": "charcoal",
+    "accent": "aqua",
+    "neutral": "charcoal",
+    "light": "peach",
+    "highlight": "mint"
+  },
+  "tokens": {
+    "background.default": "beige.50",
+    "background.muted": "beige.100",
+    "background.mutedHover": "beige.200",
+    "accent.onDark": "aqua.200"
+  }
+}

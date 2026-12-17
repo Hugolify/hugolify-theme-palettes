@@ -1,0 +1,34 @@
+{
+  "name": "Espresso",
+  "description": "Espresso brown and dark taupe with slate blue and greys.",
+  "source": "https://coolors.co/93a3b1-7c898b-636564-4c443c-322214",
+  "scales": {
+    "espresso": {
+      "900": "#322214",
+      "700": "#4c443c"
+    },
+    "slate": {
+      "400": "#93a3b1",
+      "500": "#7c898b"
+    },
+    "ash": {
+      "600": "#636564"
+    }
+  },
+  "roles": {
+    "brand": "espresso",
+    "accent": "slate",
+    "neutral": "ash",
+    "light": "slate",
+    "highlight": "espresso"
+  },
+  "tokens": {
+    "accent.onDark": "slate.200",
+    "light.default": "slate.100",
+    "light.hover": "slate.200",
+    "light.muted": "slate.50",
+    "highlight.default": "espresso.100",
+    "highlight.hover": "espresso.200",
+    "highlight.muted": "espresso.50"
+  }
+}

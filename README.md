@@ -42,7 +42,7 @@ Without `palette`, the site keeps the colours of its theme, or of the design sys
 
 ## Palettes
 
-Forest, Lagoon, Meadow, Midnight, Mono, Navy, Orchid, Sage, Sand, Wine: colours and contrast ratios in [PALETTES.md](PALETTES.md).
+Candy, Cobalt, Coral, Dusk, Electric, Ember, Espresso, Forest, Khaki, Lagoon, Meadow, Midnight, Mono, Navy, Orchid, Pastel, Saffron, Sage, Sand, Wine: colours and contrast ratios in [PALETTES.md](PALETTES.md).
 
 ## The contract
 

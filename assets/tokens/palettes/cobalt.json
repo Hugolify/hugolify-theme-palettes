@@ -1,0 +1,32 @@
+{
+  "name": "Cobalt",
+  "description": "Deep navy and saturated cobalt blues, a pale sky light.",
+  "source": "https://coolors.co/b9d6f2-061a40-0353a4-006daa-003559",
+  "scales": {
+    "cobalt": {
+      "950": "#061a40",
+      "800": "#003559",
+      "600": "#0353a4",
+      "200": "#b9d6f2"
+    },
+    "cerulean": {
+      "500": "#006daa"
+    },
+    "fog": {
+      "hue": 250,
+      "chroma": 0.012
+    }
+  },
+  "roles": {
+    "brand": "cobalt",
+    "accent": "cobalt",
+    "neutral": "fog",
+    "light": "cobalt",
+    "highlight": "cerulean"
+  },
+  "tokens": {
+    "highlight.default": "cerulean.100",
+    "highlight.hover": "cerulean.200",
+    "highlight.muted": "cerulean.50"
+  }
+}
