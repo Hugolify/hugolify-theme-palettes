@@ -31,9 +31,9 @@
     "accent.onDark": "navy.300",
     "accent.onLight": "navy.700",
     "focus": "navy.700",
-    "light.default": "navy.100",
-    "light.hover": "navy.200",
-    "light.muted": "navy.50",
+    "light.default": "navy.200",
+    "light.hover": "navy.300",
+    "light.muted": "navy.100",
     "highlight.default": "cream.100",
     "highlight.hover": "cream.200",
     "highlight.muted": "cream.50"

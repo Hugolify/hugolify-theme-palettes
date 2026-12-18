@@ -85,12 +85,12 @@
     --color-dark-strong: var(--color-petrol-950);
     --color-focus: var(--color-violet-600);
     --color-heading: var(--color-slate-950);
-    --color-highlight: var(--color-violet-100);
-    --color-highlight-hover: var(--color-violet-200);
-    --color-highlight-muted: var(--color-violet-50);
+    --color-highlight: var(--color-violet-200);
+    --color-highlight-hover: var(--color-violet-300);
+    --color-highlight-muted: var(--color-violet-100);
     --color-highlight-strong: var(--color-violet-800);
-    --color-light: var(--color-rose-200);
-    --color-light-hover: var(--color-rose-300);
+    --color-light: var(--color-rose-100);
+    --color-light-hover: var(--color-rose-200);
     --color-light-muted: var(--color-rose-100);
     --color-light-strong: var(--color-violet-700);
     --color-neutral: var(--color-slate-600);

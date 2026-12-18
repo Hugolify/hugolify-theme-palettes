@@ -78,8 +78,8 @@
     --color-highlight-hover: var(--color-green-400);
     --color-highlight-muted: var(--color-green-100);
     --color-highlight-strong: var(--color-green-800);
-    --color-light: var(--color-sky-200);
-    --color-light-hover: var(--color-sky-300);
+    --color-light: var(--color-sky-100);
+    --color-light-hover: var(--color-sky-200);
     --color-light-muted: var(--color-sky-100);
     --color-light-strong: var(--color-sky-700);
     --color-neutral: var(--color-moss-600);

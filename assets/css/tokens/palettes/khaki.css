@@ -56,8 +56,8 @@
     --color-highlight-hover: var(--color-rose-300);
     --color-highlight-muted: var(--color-rose-100);
     --color-highlight-strong: var(--color-rose-800);
-    --color-light: var(--color-khaki-300);
-    --color-light-hover: var(--color-khaki-400);
+    --color-light: var(--color-khaki-100);
+    --color-light-hover: var(--color-khaki-200);
     --color-light-muted: var(--color-khaki-100);
     --color-light-strong: var(--color-khaki-700);
     --color-neutral: var(--color-khaki-600);

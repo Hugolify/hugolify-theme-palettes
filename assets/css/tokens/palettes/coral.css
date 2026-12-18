@@ -100,8 +100,8 @@
     --color-highlight-hover: var(--color-cream-200);
     --color-highlight-muted: var(--color-cream-50);
     --color-highlight-strong: var(--color-cream-800);
-    --color-light: var(--color-mint-200);
-    --color-light-hover: var(--color-mint-300);
+    --color-light: var(--color-mint-100);
+    --color-light-hover: var(--color-mint-200);
     --color-light-muted: var(--color-mint-100);
     --color-light-strong: var(--color-mint-700);
     --color-neutral: var(--color-dove-600);

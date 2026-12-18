@@ -26,6 +26,8 @@
   },
   "tokens": {
     "accent.onDark": "ember.400",
+    "light.default": "teal.200",
+    "light.hover": "teal.300",
     "highlight.default": "ember.100",
     "highlight.hover": "ember.200",
     "highlight.muted": "ember.50"

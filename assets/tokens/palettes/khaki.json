@@ -19,10 +19,5 @@
     "neutral": "khaki",
     "light": "khaki",
     "highlight": "rose"
-  },
-  "tokens": {
-    "light.default": "khaki.300",
-    "light.hover": "khaki.400",
-    "light.muted": "khaki.100"
   }
 }

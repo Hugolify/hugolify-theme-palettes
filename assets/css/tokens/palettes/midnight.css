@@ -63,10 +63,10 @@
     --color-dark-strong: var(--color-ink-950);
     --color-focus: var(--color-periwinkle-600);
     --color-heading: var(--color-ash-950);
-    --color-highlight: var(--color-ink-100);
-    --color-highlight-hover: var(--color-ink-200);
-    --color-highlight-muted: var(--color-ink-50);
-    --color-highlight-strong: var(--color-ink-800);
+    --color-highlight: var(--color-periwinkle-300);
+    --color-highlight-hover: var(--color-periwinkle-400);
+    --color-highlight-muted: var(--color-periwinkle-200);
+    --color-highlight-strong: var(--color-periwinkle-800);
     --color-light: var(--color-periwinkle-100);
     --color-light-hover: var(--color-periwinkle-200);
     --color-light-muted: var(--color-periwinkle-50);

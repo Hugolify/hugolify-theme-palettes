@@ -89,10 +89,10 @@
     --color-highlight-hover: var(--color-saffron-300);
     --color-highlight-muted: var(--color-saffron-100);
     --color-highlight-strong: var(--color-saffron-800);
-    --color-light: var(--color-persian-200);
-    --color-light-hover: var(--color-persian-300);
-    --color-light-muted: var(--color-persian-100);
-    --color-light-strong: var(--color-persian-700);
+    --color-light: var(--color-sienna-100);
+    --color-light-hover: var(--color-sienna-200);
+    --color-light-muted: var(--color-sienna-100);
+    --color-light-strong: var(--color-sienna-700);
     --color-neutral: var(--color-stone-600);
     --color-neutral-hover: var(--color-stone-700);
     --color-neutral-muted: var(--color-stone-200);

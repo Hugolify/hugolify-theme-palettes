@@ -79,7 +79,7 @@ A palette is one JSON file in `assets/tokens/palettes/`; its name is the file na
 ```
 
 - `scales`: each colour pinned on the step (50 to 950) its lightness is closest to; the build computes the other steps in OKLCH around them. `{ "hue", "chroma" }` builds a whole scale, for the greys a palette does not give. A scale may also list all eleven steps (`oklch(52.5% 0.155 17.6)` or `#rrggbb`), they are kept as they are
-- `roles`: the scales the semantic tokens map on by default (brand 900, accent 600, neutral 50 to 950, light 200, highlight 200…, see `defaults` in `scripts/build.js`). A role can also name a scale of the design system (`yellow`, `gray`)
+- `roles`: the scales the semantic tokens map on by default (brand 900, accent 600, neutral 50 to 950, light 100, highlight 200…, see `defaults` in `scripts/build.js`). A role can also name a scale of the design system (`yellow`, `gray`)
 - `tokens`: any semantic token moved to another step, a design system colour (`gray.100`, `yellow.100`) or `white` / `black`
 
 Then:

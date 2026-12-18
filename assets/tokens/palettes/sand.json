@@ -17,7 +17,7 @@
     "accent": "clay",
     "neutral": "linen",
     "light": "clay",
-    "highlight": "linen"
+    "highlight": "clay"
   },
   "tokens": {
     "accent.default": "clay.600",
@@ -25,8 +25,8 @@
     "accent.strong": "clay.800",
     "accent.onLight": "clay.700",
     "focus": "clay.600",
-    "highlight.default": "linen.100",
-    "highlight.hover": "linen.200",
-    "highlight.muted": "linen.50"
+    "highlight.default": "clay.300",
+    "highlight.hover": "clay.400",
+    "highlight.muted": "clay.200"
   }
 }

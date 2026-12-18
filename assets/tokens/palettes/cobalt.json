@@ -23,10 +23,5 @@
     "neutral": "fog",
     "light": "cobalt",
     "highlight": "cerulean"
-  },
-  "tokens": {
-    "highlight.default": "cerulean.100",
-    "highlight.hover": "cerulean.200",
-    "highlight.muted": "cerulean.50"
   }
 }

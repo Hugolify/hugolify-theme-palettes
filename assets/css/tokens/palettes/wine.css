@@ -67,8 +67,8 @@
     --color-highlight-hover: var(--color-peach-300);
     --color-highlight-muted: var(--color-peach-100);
     --color-highlight-strong: var(--color-peach-800);
-    --color-light: var(--color-wine-200);
-    --color-light-hover: var(--color-wine-300);
+    --color-light: var(--color-wine-100);
+    --color-light-hover: var(--color-wine-200);
     --color-light-muted: var(--color-wine-100);
     --color-light-strong: var(--color-wine-700);
     --color-neutral: var(--color-stone-600);

@@ -24,11 +24,11 @@
   },
   "tokens": {
     "accent.onDark": "slate.200",
-    "light.default": "slate.100",
-    "light.hover": "slate.200",
-    "light.muted": "slate.50",
-    "highlight.default": "espresso.100",
-    "highlight.hover": "espresso.200",
-    "highlight.muted": "espresso.50"
+    "light.default": "slate.200",
+    "light.hover": "slate.300",
+    "light.muted": "slate.100",
+    "highlight.default": "espresso.300",
+    "highlight.hover": "espresso.400",
+    "highlight.muted": "espresso.200"
   }
 }

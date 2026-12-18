@@ -22,7 +22,7 @@
     "accent": "periwinkle",
     "neutral": "ash",
     "light": "periwinkle",
-    "highlight": "ink"
+    "highlight": "periwinkle"
   },
   "tokens": {
     "dark.default": "ink.950",
@@ -33,8 +33,8 @@
     "light.default": "periwinkle.100",
     "light.hover": "periwinkle.200",
     "light.muted": "periwinkle.50",
-    "highlight.default": "ink.100",
-    "highlight.hover": "ink.200",
-    "highlight.muted": "ink.50"
+    "highlight.default": "periwinkle.300",
+    "highlight.hover": "periwinkle.400",
+    "highlight.muted": "periwinkle.200"
   }
 }
