@@ -25,6 +25,7 @@
     "brand": "petrol",
     "accent": "violet",
     "neutral": "slate",
+    "dark": "petrol",
     "light": "rose",
     "highlight": "violet"
   },

@@ -47,6 +47,7 @@
     "brand": "wine",
     "accent": "wine",
     "neutral": "stone",
+    "dark": "wine",
     "light": "wine",
     "highlight": "peach"
   }

@@ -4,7 +4,7 @@
 //   1. the scales (50 to 950) are completed around the colours given
 //      (a coolors palette pins a few steps, the others are computed in OKLCH)
 //   2. the semantic colour tokens of the design system are mapped on them,
-//      from the roles (brand, accent, neutral, light, highlight) plus the
+//      from the roles (brand, accent, neutral, dark, light, highlight) plus the
 //      overrides of the palette
 //   3. the contrast of every text / background pair the themes use is
 //      checked: one failure stops the build
@@ -205,9 +205,9 @@ const dsColors = (() => {
 // Semantic tokens: the contract every palette fulfils
 // -------------------------------------------------------
 
-// Default mapping from the roles: B brand, A accent, N neutral, L light,
-// H highlight. A palette overrides any of them in "tokens".
-const defaults = ({ brand: B, accent: A, neutral: N, light: L, highlight: H }) => ({
+// Default mapping from the roles: B brand, A accent, N neutral, D dark,
+// L light, H highlight. A palette overrides any of them in "tokens".
+const defaults = ({ brand: B, accent: A, neutral: N, dark: D, light: L, highlight: H }) => ({
   'accent.default': `${A}.600`,
   'accent.hover': `${A}.700`,
   'accent.muted': `${A}.100`,
@@ -229,10 +229,10 @@ const defaults = ({ brand: B, accent: A, neutral: N, light: L, highlight: H }) =
   'brand.hover': `${B}.800`,
   'brand.muted': `${B}.100`,
   'brand.strong': `${B}.950`,
-  'dark.default': `${B}.900`,
-  'dark.hover': `${B}.950`,
-  'dark.muted': `${B}.800`,
-  'dark.strong': `${B}.950`,
+  'dark.default': `${D}.900`,
+  'dark.hover': `${D}.950`,
+  'dark.muted': `${D}.800`,
+  'dark.strong': `${D}.950`,
   focus: `${A}.600`,
   heading: `${N}.950`,
   'highlight.default': `${H}.200`,
@@ -250,8 +250,8 @@ const defaults = ({ brand: B, accent: A, neutral: N, light: L, highlight: H }) =
   onAccent: 'white',
   onBrand: 'white',
   onDark: 'white',
-  onDarkSoft: `${B}.100`,
-  onDarkMuted: `${B}.200`,
+  onDarkSoft: `${D}.100`,
+  onDarkMuted: `${D}.200`,
   onHighlight: `${N}.950`,
   onLight: `${N}.950`,
   onMuted: `${N}.950`,
@@ -321,7 +321,7 @@ function buildPalette(file) {
 
   // A role names one of the palette's scales, or a scale of the design
   // system (gray, yellow…)
-  for (const role of ['brand', 'accent', 'neutral', 'light', 'highlight']) {
+  for (const role of ['brand', 'accent', 'neutral', 'dark', 'light', 'highlight']) {
     const r = src.roles?.[role];
     if (!scales[r] && !dsColors[`${r}.500`]) throw new Error(`${slug}: role "${role}" must name a scale`);
   }
@@ -464,7 +464,7 @@ const doc = [
     p.src.description ?? '',
     '',
     ...(p.src.source ? [`From ${p.src.source}`, ''] : []),
-    `Roles: brand \`${p.src.roles.brand}\`, accent \`${p.src.roles.accent}\`, neutral \`${p.src.roles.neutral}\`, light \`${p.src.roles.light}\`, highlight \`${p.src.roles.highlight}\`.`,
+    `Roles: brand \`${p.src.roles.brand}\`, accent \`${p.src.roles.accent}\`, neutral \`${p.src.roles.neutral}\`, dark \`${p.src.roles.dark}\`, light \`${p.src.roles.light}\`, highlight \`${p.src.roles.highlight}\`.`,
     '',
   ]),
 ].join('\n');

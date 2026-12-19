@@ -35,7 +35,7 @@ Thistle, cotton-candy pinks and baby blues; deep purple text and dark surfaces b
 
 From https://coolors.co/cdb4db-ffc8dd-ffafcc-bde0fe-a2d2ff
 
-Roles: brand `thistle`, accent `pink`, neutral `lilac`, light `sky`, highlight `pink`.
+Roles: brand `thistle`, accent `pink`, neutral `lilac`, dark `thistle`, light `sky`, highlight `pink`.
 
 ## Cobalt
 
@@ -45,7 +45,7 @@ Deep navy and saturated cobalt blues, a pale sky light.
 
 From https://coolors.co/b9d6f2-061a40-0353a4-006daa-003559
 
-Roles: brand `cobalt`, accent `cobalt`, neutral `fog`, light `cobalt`, highlight `cerulean`.
+Roles: brand `cobalt`, accent `cobalt`, neutral `fog`, dark `cobalt`, light `cobalt`, highlight `cerulean`.
 
 ## Coral
 
@@ -55,7 +55,7 @@ Dark plum, vivid raspberry and coral, with mint grey and cream.
 
 From https://coolors.co/331832-d81e5b-f0544f-c6d8d3-fdf0d5
 
-Roles: brand `plum`, accent `raspberry`, neutral `dove`, light `mint`, highlight `cream`.
+Roles: brand `plum`, accent `raspberry`, neutral `dove`, dark `plum`, light `mint`, highlight `cream`.
 
 ## Dusk
 
@@ -65,7 +65,7 @@ Muted lavender, heather greys and warm taupes.
 
 From https://coolors.co/6c698d-d4d2d5-bfafa6-aa968a-6e6a6f
 
-Roles: brand `lavender`, accent `lavender`, neutral `heather`, light `lavender`, highlight `taupe`.
+Roles: brand `lavender`, accent `lavender`, neutral `heather`, dark `lavender`, light `lavender`, highlight `taupe`.
 
 ## Electric
 
@@ -75,7 +75,7 @@ Deep indigo and violet, electric magenta, bright blue and ice.
 
 From https://coolors.co/f72585-7209b7-3a0ca3-4361ee-4cc9f0
 
-Roles: brand `violet`, accent `magenta`, neutral `haze`, light `blue`, highlight `magenta`.
+Roles: brand `violet`, accent `magenta`, neutral `haze`, dark `violet`, light `blue`, highlight `magenta`.
 
 ## Ember
 
@@ -85,7 +85,7 @@ Deep teal, sea blue and ice, with orange and burnt red.
 
 From https://coolors.co/042a2b-5eb1bf-cdedf6-ef7b45-d84727
 
-Roles: brand `teal`, accent `ember`, neutral `mist`, light `teal`, highlight `ember`.
+Roles: brand `teal`, accent `ember`, neutral `mist`, dark `teal`, light `teal`, highlight `ember`.
 
 ## Espresso
 
@@ -95,7 +95,7 @@ Espresso brown and dark taupe with slate blue and greys.
 
 From https://coolors.co/93a3b1-7c898b-636564-4c443c-322214
 
-Roles: brand `espresso`, accent `slate`, neutral `ash`, light `slate`, highlight `espresso`.
+Roles: brand `espresso`, accent `slate`, neutral `ash`, dark `espresso`, light `slate`, highlight `espresso`.
 
 ## Forest
 
@@ -103,7 +103,7 @@ Roles: brand `espresso`, accent `slate`, neutral `ash`, light `slate`, highlight
 
 Dark forest green and brick red, greens for every neutral.
 
-Roles: brand `forest`, accent `brick`, neutral `forest`, light `forest`, highlight `brick`.
+Roles: brand `forest`, accent `brick`, neutral `forest`, dark `forest`, light `forest`, highlight `brick`.
 
 ## Khaki
 
@@ -113,7 +113,7 @@ Khaki, straw and parchment with terracotta and dusty rose.
 
 From https://coolors.co/a3a380-d6ce93-efebce-d8a48f-bb8588
 
-Roles: brand `khaki`, accent `rose`, neutral `khaki`, light `khaki`, highlight `rose`.
+Roles: brand `khaki`, accent `rose`, neutral `khaki`, dark `khaki`, light `khaki`, highlight `rose`.
 
 ## Lagoon
 
@@ -123,7 +123,7 @@ Deep teal and a bright blue accent, cyan and blush, on a warm taupe grey.
 
 From https://coolors.co/ffeaee-7f675b-0075f2-00f2f2-096b72
 
-Roles: brand `teal`, accent `blue`, neutral `taupe`, light `teal`, highlight `blush`.
+Roles: brand `teal`, accent `blue`, neutral `taupe`, dark `teal`, light `teal`, highlight `blush`.
 
 ## Meadow
 
@@ -133,7 +133,7 @@ Forest and meadow greens, mint and a pale sky blue.
 
 From https://coolors.co/2f4b26-3e885b-85bda6-bedcfe-c0d7bb
 
-Roles: brand `green`, accent `green`, neutral `moss`, light `sky`, highlight `green`.
+Roles: brand `green`, accent `green`, neutral `moss`, dark `green`, light `sky`, highlight `green`.
 
 ## Midnight
 
@@ -143,7 +143,7 @@ Warm near-black, slate and periwinkle blue.
 
 From https://coolors.co/191308-322a26-454b66-677db7-9ca3db
 
-Roles: brand `ink`, accent `periwinkle`, neutral `ash`, light `periwinkle`, highlight `periwinkle`.
+Roles: brand `ink`, accent `periwinkle`, neutral `ash`, dark `ink`, light `periwinkle`, highlight `periwinkle`.
 
 ## Mono
 
@@ -151,7 +151,7 @@ Roles: brand `ink`, accent `periwinkle`, neutral `ash`, light `periwinkle`, high
 
 Black and white on cool greys, pale light and neutral grounds: the photographs bring the colour. The default palette of hugolify-theme-5 and hugolify-theme-6.
 
-Roles: brand `cool`, accent `cool`, neutral `cool`, light `cool`, highlight `yellow`.
+Roles: brand `cool`, accent `cool`, neutral `cool`, dark `cool`, light `cool`, highlight `yellow`.
 
 ## Navy
 
@@ -161,7 +161,7 @@ Navy and steel blue on a cream highlight.
 
 From https://coolors.co/0d1321-1d2d44-3e5c76-748cab-f0ebd8
 
-Roles: brand `navy`, accent `navy`, neutral `fog`, light `navy`, highlight `cream`.
+Roles: brand `navy`, accent `navy`, neutral `fog`, dark `navy`, light `navy`, highlight `cream`.
 
 ## Orchid
 
@@ -171,7 +171,7 @@ Petrol blue and night indigo, violet accent, orchid pinks.
 
 From https://coolors.co/012a36-29274c-7e52a0-d295bf-e6bccd
 
-Roles: brand `petrol`, accent `violet`, neutral `slate`, light `rose`, highlight `violet`.
+Roles: brand `petrol`, accent `violet`, neutral `slate`, dark `petrol`, light `rose`, highlight `violet`.
 
 ## Pastel
 
@@ -181,7 +181,7 @@ Peach, sand, mint and aqua pastels around a charcoal grey.
 
 From https://coolors.co/fac9b8-e5d4c0-c5decd-a1e8cc-495159
 
-Roles: brand `charcoal`, accent `aqua`, neutral `charcoal`, light `peach`, highlight `mint`.
+Roles: brand `charcoal`, accent `aqua`, neutral `charcoal`, dark `charcoal`, light `peach`, highlight `mint`.
 
 ## Saffron
 
@@ -191,7 +191,7 @@ Charcoal teal and persian green, saffron yellow, sandy orange and burnt sienna.
 
 From https://coolors.co/264653-2a9d8f-e9c46a-f4a261-e76f51
 
-Roles: brand `slate`, accent `persian`, neutral `stone`, light `sienna`, highlight `saffron`.
+Roles: brand `slate`, accent `persian`, neutral `stone`, dark `slate`, light `sienna`, highlight `saffron`.
 
 ## Sage
 
@@ -201,7 +201,7 @@ Mauve taupe and pale sage: quiet, almost colourless, earthy.
 
 From https://coolors.co/4e3d42-6d6466-9f9f92-c9d5b5-e3dbdb
 
-Roles: brand `mauve`, accent `sage`, neutral `mist`, light `sage`, highlight `mist`.
+Roles: brand `mauve`, accent `sage`, neutral `mist`, dark `mauve`, light `sage`, highlight `mist`.
 
 ## Sand
 
@@ -211,7 +211,7 @@ Clay, blush and linen: a pale, soft palette; the text and the dark surfaces are 
 
 From https://coolors.co/d0b8ac-f3d8c7-efe5dc-fbfefb-ffffff
 
-Roles: brand `clay`, accent `clay`, neutral `linen`, light `clay`, highlight `clay`.
+Roles: brand `clay`, accent `clay`, neutral `linen`, dark `clay`, light `clay`, highlight `clay`.
 
 ## Wine
 
@@ -221,4 +221,4 @@ Deep wine, raspberry and peach on a warm stone grey. The palette of hugolify-the
 
 From https://coolors.co/461220-8c2f39-b23a48-fcb9b2-fed0bb
 
-Roles: brand `wine`, accent `wine`, neutral `stone`, light `wine`, highlight `peach`.
+Roles: brand `wine`, accent `wine`, neutral `stone`, dark `wine`, light `wine`, highlight `peach`.

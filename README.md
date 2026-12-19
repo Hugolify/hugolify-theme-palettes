@@ -73,13 +73,13 @@ A palette is one JSON file in `assets/tokens/palettes/`; its name is the file na
     "rose": { "400": "#d295bf", "300": "#e6bccd" },
     "slate": { "hue": 222, "chroma": 0.015 }
   },
-  "roles": { "brand": "petrol", "accent": "violet", "neutral": "slate", "light": "rose", "highlight": "violet" },
+  "roles": { "brand": "petrol", "accent": "violet", "neutral": "slate", "dark": "petrol", "light": "rose", "highlight": "violet" },
   "tokens": { "accent.onDark": "rose.400", "light.default": "rose.300" }
 }
 ```
 
 - `scales`: each colour pinned on the step (50 to 950) its lightness is closest to; the build computes the other steps in OKLCH around them. `{ "hue", "chroma" }` builds a whole scale, for the greys a palette does not give. A scale may also list all eleven steps (`oklch(52.5% 0.155 17.6)` or `#rrggbb`), they are kept as they are
-- `roles`: the scales the semantic tokens map on by default (brand 900, accent 600, neutral 50 to 950, light 100, highlight 200…, see `defaults` in `scripts/build.js`). A role can also name a scale of the design system (`yellow`, `gray`)
+- `roles`: the scales the semantic tokens map on by default (brand 900, accent 600, neutral 50 to 950, dark 900 with its 100 and 200 for the text on it, light 100, highlight 200…, see `defaults` in `scripts/build.js`). A role can also name a scale of the design system (`yellow`, `gray`)
 - `tokens`: any semantic token moved to another step, a design system colour (`gray.100`, `yellow.100`) or `white` / `black`
 
 Then:

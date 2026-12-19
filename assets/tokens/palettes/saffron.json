@@ -25,6 +25,7 @@
     "brand": "slate",
     "accent": "persian",
     "neutral": "stone",
+    "dark": "slate",
     "light": "sienna",
     "highlight": "saffron"
   },

@@ -21,6 +21,7 @@
     "brand": "teal",
     "accent": "ember",
     "neutral": "mist",
+    "dark": "teal",
     "light": "teal",
     "highlight": "ember"
   },

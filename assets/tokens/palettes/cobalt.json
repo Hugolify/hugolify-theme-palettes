@@ -21,6 +21,7 @@
     "brand": "cobalt",
     "accent": "cobalt",
     "neutral": "fog",
+    "dark": "cobalt",
     "light": "cobalt",
     "highlight": "cerulean"
   }

@@ -19,6 +19,7 @@
     "brand": "espresso",
     "accent": "slate",
     "neutral": "ash",
+    "dark": "espresso",
     "light": "slate",
     "highlight": "espresso"
   },
