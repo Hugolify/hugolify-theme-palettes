@@ -30,13 +30,6 @@
     "highlight": "saffron"
   },
   "tokens": {
-    "brand.default": "slate.700",
-    "brand.hover": "slate.800",
-    "brand.strong": "slate.900",
-    "dark.default": "slate.700",
-    "dark.hover": "slate.800",
-    "dark.muted": "slate.600",
-    "dark.strong": "slate.900",
     "accent.onDark": "saffron.300",
     "onDarkSoft": "slate.100",
     "onDarkMuted": "saffron.200"

@@ -42,10 +42,10 @@
     --color-border-hover: var(--color-linen-500);
     --color-border-hover-on-muted: var(--color-linen-600);
     --color-border-control: var(--color-linen-500);
-    --color-brand: var(--color-clay-900);
+    --color-brand: var(--color-clay-700);
     --color-brand-hover: var(--color-clay-800);
     --color-brand-muted: var(--color-clay-100);
-    --color-brand-strong: var(--color-clay-950);
+    --color-brand-strong: var(--color-clay-900);
     --color-dark: var(--color-clay-900);
     --color-dark-hover: var(--color-clay-950);
     --color-dark-muted: var(--color-clay-800);

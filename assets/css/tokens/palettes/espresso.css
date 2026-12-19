@@ -53,10 +53,10 @@
     --color-border-hover: var(--color-ash-500);
     --color-border-hover-on-muted: var(--color-ash-600);
     --color-border-control: var(--color-ash-500);
-    --color-brand: var(--color-espresso-900);
+    --color-brand: var(--color-espresso-700);
     --color-brand-hover: var(--color-espresso-800);
     --color-brand-muted: var(--color-espresso-100);
-    --color-brand-strong: var(--color-espresso-950);
+    --color-brand-strong: var(--color-espresso-900);
     --color-dark: var(--color-espresso-900);
     --color-dark-hover: var(--color-espresso-950);
     --color-dark-muted: var(--color-espresso-800);

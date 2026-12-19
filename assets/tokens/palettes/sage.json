@@ -24,11 +24,6 @@
     "highlight": "mist"
   },
   "tokens": {
-    "brand.default": "mauve.800",
-    "brand.hover": "mauve.900",
-    "dark.default": "mauve.800",
-    "dark.hover": "mauve.900",
-    "dark.muted": "mauve.700",
     "accent.default": "sage.600",
     "accent.hover": "sage.700",
     "accent.strong": "sage.800",

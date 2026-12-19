@@ -68,10 +68,10 @@
     --color-brand-hover: var(--color-green-800);
     --color-brand-muted: var(--color-green-100);
     --color-brand-strong: var(--color-green-900);
-    --color-dark: var(--color-green-700);
-    --color-dark-hover: var(--color-green-800);
-    --color-dark-muted: var(--color-green-600);
-    --color-dark-strong: var(--color-green-900);
+    --color-dark: var(--color-green-900);
+    --color-dark-hover: var(--color-green-950);
+    --color-dark-muted: var(--color-green-800);
+    --color-dark-strong: var(--color-green-950);
     --color-focus: var(--color-green-600);
     --color-heading: var(--color-moss-950);
     --color-highlight: var(--color-green-300);

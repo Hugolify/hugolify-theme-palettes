@@ -87,12 +87,12 @@
     --color-border-hover-on-muted: var(--color-dove-600);
     --color-border-control: var(--color-dove-500);
     --color-brand: var(--color-plum-900);
-    --color-brand-hover: var(--color-plum-800);
+    --color-brand-hover: var(--color-plum-950);
     --color-brand-muted: var(--color-plum-100);
     --color-brand-strong: var(--color-plum-950);
-    --color-dark: var(--color-plum-900);
-    --color-dark-hover: var(--color-plum-950);
-    --color-dark-muted: var(--color-plum-800);
+    --color-dark: var(--color-plum-950);
+    --color-dark-hover: var(--color-plum-900);
+    --color-dark-muted: var(--color-plum-900);
     --color-dark-strong: var(--color-plum-950);
     --color-focus: var(--color-raspberry-600);
     --color-heading: var(--color-dove-950);

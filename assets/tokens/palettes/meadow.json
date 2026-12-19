@@ -28,13 +28,6 @@
     "highlight": "green"
   },
   "tokens": {
-    "brand.default": "green.700",
-    "brand.hover": "green.800",
-    "brand.strong": "green.900",
-    "dark.default": "green.700",
-    "dark.hover": "green.800",
-    "dark.muted": "green.600",
-    "dark.strong": "green.900",
     "accent.default": "green.600",
     "accent.hover": "green.700",
     "accent.strong": "green.800",

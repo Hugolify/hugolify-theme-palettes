@@ -42,10 +42,10 @@
     --color-border-hover: var(--color-khaki-500);
     --color-border-hover-on-muted: var(--color-khaki-600);
     --color-border-control: var(--color-khaki-500);
-    --color-brand: var(--color-khaki-900);
+    --color-brand: var(--color-khaki-700);
     --color-brand-hover: var(--color-khaki-800);
     --color-brand-muted: var(--color-khaki-100);
-    --color-brand-strong: var(--color-khaki-950);
+    --color-brand-strong: var(--color-khaki-900);
     --color-dark: var(--color-khaki-900);
     --color-dark-hover: var(--color-khaki-950);
     --color-dark-muted: var(--color-khaki-800);

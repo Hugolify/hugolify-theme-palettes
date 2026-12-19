@@ -53,10 +53,10 @@
     --color-border-hover: var(--color-stone-500);
     --color-border-hover-on-muted: var(--color-stone-600);
     --color-border-control: var(--color-stone-500);
-    --color-brand: var(--color-wine-900);
+    --color-brand: var(--color-wine-700);
     --color-brand-hover: var(--color-wine-800);
     --color-brand-muted: var(--color-wine-100);
-    --color-brand-strong: var(--color-wine-950);
+    --color-brand-strong: var(--color-wine-900);
     --color-dark: var(--color-wine-900);
     --color-dark-hover: var(--color-wine-950);
     --color-dark-muted: var(--color-wine-800);

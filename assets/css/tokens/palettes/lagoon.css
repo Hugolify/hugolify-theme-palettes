@@ -64,10 +64,10 @@
     --color-border-hover: var(--color-taupe-500);
     --color-border-hover-on-muted: var(--color-taupe-600);
     --color-border-control: var(--color-taupe-500);
-    --color-brand: var(--color-teal-900);
-    --color-brand-hover: var(--color-teal-800);
+    --color-brand: var(--color-teal-600);
+    --color-brand-hover: var(--color-teal-700);
     --color-brand-muted: var(--color-teal-100);
-    --color-brand-strong: var(--color-teal-950);
+    --color-brand-strong: var(--color-teal-900);
     --color-dark: var(--color-teal-900);
     --color-dark-hover: var(--color-teal-950);
     --color-dark-muted: var(--color-teal-800);

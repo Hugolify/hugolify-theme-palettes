@@ -53,10 +53,10 @@
     --color-border-hover: var(--color-fog-500);
     --color-border-hover-on-muted: var(--color-fog-600);
     --color-border-control: var(--color-fog-500);
-    --color-brand: var(--color-cobalt-900);
-    --color-brand-hover: var(--color-cobalt-800);
+    --color-brand: var(--color-cobalt-800);
+    --color-brand-hover: var(--color-cobalt-900);
     --color-brand-muted: var(--color-cobalt-100);
-    --color-brand-strong: var(--color-cobalt-950);
+    --color-brand-strong: var(--color-cobalt-900);
     --color-dark: var(--color-cobalt-900);
     --color-dark-hover: var(--color-cobalt-950);
     --color-dark-muted: var(--color-cobalt-800);

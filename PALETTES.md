@@ -6,36 +6,36 @@ Every palette passes the contrast checks of `scripts/build.js` (WCAG AA). Key ra
 
 | Palette | Brand | Accent | Light | Highlight | Text | Accent | On accent | On brand | Accent on dark | Accent on highlight |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Candy](#candy) | `#31173e` | `#9c3162` | `#dbeeff` | `#ffc8dd` | 16.4 | 6.5 | 6.9 | 15.9 | 11.0 | 7.2 |
-| [Cobalt](#cobalt) | `#03284f` | `#0353a4` | `#d7e8f8` | `#bad9f4` | 16.3 | 7.1 | 7.6 | 14.8 | 9.9 | 7.1 |
-| [Coral](#coral) | `#331832` | `#a90042` | `#dee9e6` | `#fdf0d5` | 16.4 | 7.1 | 7.6 | 15.9 | 7.7 | 9.8 |
-| [Dusk](#dusk) | `#211f34` | `#514e6f` | `#e9e9f1` | `#dad0ca` | 16.1 | 7.1 | 7.9 | 16.1 | 11.3 | 7.5 |
-| [Electric](#electric) | `#210068` | `#95004c` | `#cceffc` | `#ffc1d2` | 16.4 | 8.2 | 8.8 | 16.6 | 10.9 | 8.0 |
-| [Ember](#ember) | `#042a2b` | `#ae2600` | `#cdedf6` | `#ffeae2` | 16.3 | 6.4 | 6.8 | 15.3 | 5.5 | 8.8 |
-| [Espresso](#espresso) | `#322214` | `#5b686b` | `#dce2e7` | `#cac5c0` | 16.3 | 5.4 | 5.7 | 15.3 | 11.7 | 5.2 |
-| [Forest](#forest) | `#1c2824` | `#9f2e2b` | `#ebf0ee` | `#ffe8e5` | 16.3 | 6.7 | 7.2 | 15.2 | 8.4 | 6.2 |
-| [Khaki](#khaki) | `#28270a` | `#7b4448` | `#efebce` | `#ebc9bc` | 16.0 | 7.0 | 7.6 | 15.1 | 9.8 | 7.2 |
-| [Lagoon](#lagoon) | `#002c30` | `#0058ba` | `#a0f9f8` | `#ffeaee` | 16.3 | 6.2 | 6.8 | 14.9 | 11.3 | 8.8 |
-| [Meadow](#meadow) | `#2f4b26` | `#36683b` | `#dbecff` | `#c0d7bb` | 16.3 | 6.2 | 6.6 | 9.7 | 6.3 | 6.3 |
+| [Candy](#candy) | `#880d1e` | `#b10031` | `#e6f7f9` | `#fdc7d8` | 16.5 | 6.9 | 7.2 | 9.9 | 9.9 | 7.2 |
+| [Cobalt](#cobalt) | `#003559` | `#0353a4` | `#d7e8f8` | `#bad9f4` | 16.3 | 7.1 | 7.6 | 12.7 | 9.9 | 7.1 |
+| [Coral](#coral) | `#331832` | `#a90042` | `#dee9e6` | `#fdf0d5` | 16.4 | 7.1 | 7.6 | 15.9 | 8.7 | 9.8 |
+| [Dusk](#dusk) | `#6c698d` | `#514e6f` | `#e9e9f1` | `#dad0ca` | 16.1 | 7.1 | 7.9 | 5.2 | 11.3 | 7.5 |
+| [Electric](#electric) | `#7209b7` | `#95004c` | `#cceffc` | `#ffc1d2` | 16.4 | 8.2 | 8.8 | 8.6 | 10.9 | 8.0 |
+| [Ember](#ember) | `#042a2b` | `#ae2600` | `#cdedf6` | `#ffeae2` | 16.3 | 6.4 | 6.8 | 15.3 | 6.3 | 8.8 |
+| [Espresso](#espresso) | `#4c443c` | `#5b686b` | `#dce2e7` | `#cac5c0` | 16.3 | 5.4 | 5.7 | 9.5 | 11.7 | 5.2 |
+| [Forest](#forest) | `#394641` | `#9f2e2b` | `#ebf0ee` | `#ffe8e5` | 16.3 | 6.7 | 7.2 | 9.9 | 8.4 | 6.2 |
+| [Khaki](#khaki) | `#46451f` | `#7b4448` | `#efebce` | `#ebc9bc` | 16.0 | 7.0 | 7.6 | 9.8 | 9.8 | 7.2 |
+| [Lagoon](#lagoon) | `#096b72` | `#0058ba` | `#a0f9f8` | `#ffeaee` | 16.3 | 6.2 | 6.8 | 6.3 | 11.3 | 8.8 |
+| [Meadow](#meadow) | `#2f4b26` | `#36683b` | `#dbecff` | `#c0d7bb` | 16.3 | 6.2 | 6.6 | 9.7 | 9.8 | 6.3 |
 | [Midnight](#midnight) | `#322a26` | `#55628e` | `#f0f2fb` | `#c4c9ee` | 16.4 | 5.6 | 6.0 | 14.0 | 7.6 | 5.3 |
 | [Mono](#mono) | `#000000` | `#000000` | `#f3f4f6` | `#fef9c2` | 17.8 | 21.0 | 21.0 | 21.0 | 17.8 | 19.6 |
-| [Navy](#navy) | `#1d2d44` | `#3e5c76` | `#e3e9f1` | `#f0ebd8` | 16.3 | 6.5 | 7.0 | 13.9 | 9.0 | 5.9 |
-| [Orchid](#orchid) | `#012a36` | `#7e52a0` | `#f9eef2` | `#ece1f6` | 16.3 | 5.4 | 5.8 | 15.2 | 6.3 | 7.2 |
-| [Pastel](#pastel) | `#1d2227` | `#00684e` | `#fde1d7` | `#c5decd` | 16.2 | 6.2 | 6.8 | 16.1 | 11.5 | 7.1 |
-| [Saffron](#saffron) | `#264653` | `#00796d` | `#ffe2cd` | `#f5e1b5` | 16.3 | 5.0 | 5.3 | 10.1 | 6.0 | 6.5 |
-| [Sage](#sage) | `#4e3d42` | `#5d5d4e` | `#e0e7d4` | `#e3dbdb` | 16.3 | 6.2 | 6.7 | 10.1 | 6.6 | 7.3 |
-| [Sand](#sand) | `#341e12` | `#6f5141` | `#f9eae1` | `#d0b8ac` | 17.4 | 7.1 | 7.2 | 15.7 | 11.6 | 5.6 |
-| [Wine](#wine) | `#461220` | `#b23a48` | `#ffdfdc` | `#fed0bb` | 16.4 | 5.5 | 5.9 | 15.4 | 9.3 | 5.8 |
+| [Navy](#navy) | `#1d2d44` | `#3e5c76` | `#e3e9f1` | `#f0ebd8` | 16.3 | 6.5 | 7.0 | 13.9 | 11.9 | 5.9 |
+| [Orchid](#orchid) | `#012a36` | `#7e52a0` | `#f9eef2` | `#ece1f6` | 16.3 | 5.4 | 5.8 | 15.2 | 7.3 | 7.2 |
+| [Pastel](#pastel) | `#495159` | `#00684e` | `#fde1d7` | `#c5decd` | 16.2 | 6.2 | 6.8 | 8.1 | 11.5 | 7.1 |
+| [Saffron](#saffron) | `#264653` | `#00796d` | `#ffe2cd` | `#f5e1b5` | 16.3 | 5.0 | 5.3 | 10.1 | 9.2 | 6.5 |
+| [Sage](#sage) | `#6d6466` | `#5d5d4e` | `#e0e7d4` | `#e3dbdb` | 16.3 | 6.2 | 6.7 | 5.7 | 8.6 | 7.3 |
+| [Sand](#sand) | `#553829` | `#6f5141` | `#f9eae1` | `#d0b8ac` | 17.4 | 7.1 | 7.2 | 10.6 | 11.6 | 5.6 |
+| [Wine](#wine) | `#8c2f39` | `#b23a48` | `#ffdfdc` | `#fed0bb` | 16.4 | 5.5 | 5.9 | 8.1 | 9.3 | 5.8 |
 
 ## Candy
 
 `params.palette: candy`
 
-Thistle, cotton-candy pinks and baby blues; deep purple text and dark surfaces built from the thistle.
+Burgundy and crimson reds, bubblegum pinks and a pale ice blue.
 
-From https://coolors.co/cdb4db-ffc8dd-ffafcc-bde0fe-a2d2ff
+From https://coolors.co/880d1e-dd2d4a-f26a8d-f49cbb-cbeef3
 
-Roles: brand `thistle`, accent `pink`, neutral `lilac`, dark `thistle`, light `sky`, highlight `pink`.
+Roles: brand `burgundy`, accent `crimson`, neutral `ice`, dark `burgundy`, light `ice`, highlight `pink`.
 
 ## Cobalt
 
